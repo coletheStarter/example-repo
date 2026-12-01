@@ -1,0 +1,2 @@
+**Git Practice Project**
+**The following repository is for me to practice some of the knowledge that I have gained with regard to working with git and Github, inside this repository is stored one of my recursion programs that finds the sum of a list by means of recursive methods. The file sum_recursion.py contains a function that takes a stopping index and a list value, and takes the list value with the index of the stopping index, added to a recursive call of the function with the stopping index decrementing by 1 until the stopping index is smaller than 0.
